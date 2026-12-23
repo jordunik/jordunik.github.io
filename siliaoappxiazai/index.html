@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>私聊app下载_加密陪聊软件安装_即时私聊客户端获取</title>
+<meta name="description" content="私聊app下载官方网站，提供私聊app下载安装说明、版本更新记录、端到端加密与隐私保护机制解析，以及Android、iOS、Windows桌面端获取指南。">
+<meta name="keywords" content="私聊app下载,私聊软件下载,加密私聊app,私聊客户端,即时私聊下载">
+<meta name="theme-color" content="#1f3a8a">
+<link rel="canonical" href="https://www.siliao-app-download.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="私聊app下载_加密陪聊软件安装_即时私聊客户端获取">
+<meta property="og:description" content="私聊app下载官方指引：安装包说明、隐私加密机制、多端同步与版本更新记录。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.siliao-app-download.example/#org",
+      "name": "私聊app下载",
+      "alternateName": "私聊",
+      "url": "https://www.siliao-app-download.example/",
+      "description": "提供私聊app下载安装指引、版本记录与隐私保护说明的官方站点。",
+      "foundingDate": "2021-05-18",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "用户支持",
+        "email": "support@siliao-app-download.example",
+        "availableLanguage": ["zh-CN"]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.siliao-app-download.example/#website",
+      "url": "https://www.siliao-app-download.example/",
+      "name": "私聊app下载",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.siliao-app-download.example/#org" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "私聊",
+      "operatingSystem": "Android, iOS, Windows, macOS",
+      "applicationCategory": "CommunicationApplication",
+      "description": "支持端到端加密、阅后即焚与多端同步的即时私聊客户端。",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "2316"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "私聊app下载需要注意什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "私聊app下载应通过官方下载页获取安装包，下载前核对文件名、安装包体积与摘要值，安装时仅授予必要权限。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "私聊app下载后聊天记录是否加密？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "私聊客户端默认启用端到端加密，文本、语音与图片消息在发送端加密，密钥仅保存在双方设备上。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#1f3a8a;
+    --brand-soft:#2f52b8;
+    --brand-ink:#101d3d;
+    --accent:#12a59d;
+    --accent-soft:#e4f6f4;
+    --ink:#16202e;
+    --muted:#5b6779;
+    --line:#dfe4ec;
+    --bg:#f5f7fb;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(16,29,61,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--brand-soft)}
+  a:focus-visible,button:focus-visible,input:focus-visible{
+    outline:3px solid var(--accent);
+    outline-offset:2px;
+    border-radius:6px;
+  }
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.12rem;color:var(--brand-ink);
+    letter-spacing:.02em;white-space:nowrap;
+  }
+  .logo .dot{
+    width:32px;height:32px;border-radius:10px;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.85rem;
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{
+    display:flex;gap:.2rem;list-style:none;margin:0;padding:0;
+  }
+  nav.main a{
+    display:block;padding:.45rem .7rem;border-radius:9px;
+    color:var(--muted);font-size:.94rem;font-weight:600;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover{background:#eef2fb;color:var(--brand)}
+  nav.main a[aria-current="true"]{color:var(--brand);background:#eaf0fd}
+  .nav-toggle{
+    display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+    border-radius:10px;padding:.45rem .6rem;font-size:1rem;cursor:pointer;color:var(--brand-ink);
+  }
+  .nav-toggle:hover{background:#f1f4fb}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 520px at 12% -10%,#dbe6ff 0%,rgba(219,230,255,0) 62%),
+      radial-gradient(900px 460px at 92% 8%,#d8f4f0 0%,rgba(216,244,240,0) 60%),
+      linear-gradient(180deg,#fbfcff,#f2f5fc);
+    padding:3.2rem 0 3rem;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  }
+  .pill{
+    display:inline-flex;align-items:center;gap:.4rem;
+    background:#fff;border:1px solid var(--line);color:var(--brand);
+    border-radius:999px;padding:.28rem .8rem;font-size:.84rem;font-weight:700;
+    box-shadow:var(--shadow);
+  }
+  h1{
+    font-size:clamp(1.9rem,4.2vw,2.85rem);line-height:1.32;
+    margin:.9rem 0 .8rem;color:var(--brand-ink);letter-spacing:.01em;
+  }
+  h1 em{font-style:normal;color:var(--brand);}
+  .lead{color:var(--muted);font-size:1.02rem;margin:0 0 1.4rem}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+    padding:.72rem 1.25rem;border-radius:12px;font-weight:700;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(31,58,138,.28)}
+  .btn-primary:hover{background:var(--brand-soft);transform:translateY(-2px);color:#fff}
+  .btn-ghost{background:#fff;color:var(--brand-ink);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;
+  }
+  .stat{
+    background:rgba(255,255,255,.78);border:1px solid var(--line);border-radius:14px;
+    padding:.75rem .8rem;
+  }
+  .stat b{display:block;font-size:1.28rem;color:var(--brand);line-height:1.3}
+  .stat span{font-size:.8rem;color:var(--muted)}
+
+  .hero-card{
+    background:#fff;border-radius:22px;box-shadow:var(--shadow);
+    border:1px solid var(--line);overflow:hidden;
+  }
+  .hero-card .thumb{position:relative}
+  .hero-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .hero-card .body{padding:1.1rem 1.2rem 1.3rem}
+  .hero-card h2{font-size:1.05rem;margin:0 0 .4rem;color:var(--brand-ink)}
+  .hero-card p{margin:0;font-size:.9rem;color:var(--muted)}
+  .meta-line{
+    display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem;font-size:.8rem;color:var(--muted);
+  }
+  .tag{background:var(--accent-soft);color:#0b7f79;border-radius:999px;padding:.15rem .6rem;font-weight:600}
+
+  /* Sections */
+  section.block{padding:3rem 0}
+  section.block.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{max-width:760px;margin-bottom:1.6rem}
+  .sec-kicker{
+    font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:.16em;text-transform:uppercase;
+  }
+  h2.sec-title{
+    font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.35rem 0 .5rem;color:var(--brand-ink);
+  }
+  .sec-head p{color:var(--muted);margin:0}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d6f5}
+  .card h3{margin:.2rem 0 .5rem;font-size:1.06rem;color:var(--brand-ink)}
+  .card p{margin:0;color:var(--muted);font-size:.93rem}
+  .icon{
+    width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+    background:#eef2fd;color:var(--brand);font-weight:800;font-size:1rem;margin-bottom:.6rem;
+  }
+
+  /* filter */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+    margin-bottom:1.2rem;
+  }
+  .filters{display:flex;flex-wrap:wrap;gap:.45rem}
+  .chip{
+    background:#fff;border:1px solid var(--line);color:var(--muted);
+    border-radius:999px;padding:.38rem .9rem;font-size:.88rem;cursor:pointer;font-weight:600;
+    transition:all .18s;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.35rem .7rem}
+  .search-box input{border:none;outline:none;font-size:.92rem;padding:.3rem;width:min(240px,52vw);font-family:inherit;color:var(--ink)}
+  .empty-note{color:var(--muted);font-size:.9rem;padding:.9rem 0}
+
+  .log-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.2rem;margin-bottom:.85rem;transition:box-shadow .2s,border-color .2s;
+  }
+  .log-item:hover{box-shadow:var(--shadow);border-color:#c9d6f5}
+  .log-top{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-bottom:.4rem}
+  .ver{font-weight:800;color:var(--brand);font-size:1.02rem}
+  .date{font-size:.82rem;color:var(--muted)}
+  .log-item p{margin:.2rem 0 .7rem;color:var(--muted);font-size:.93rem}
+  .log-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+  .mini{
+    background:#f4f7fd;border:1px solid var(--line);color:var(--muted);
+    border-radius:10px;padding:.3rem .7rem;font-size:.83rem;cursor:pointer;font-weight:600;
+    transition:all .18s;font-family:inherit;display:inline-flex;align-items:center;gap:.35rem;
+  }
+  .mini:hover{border-color:var(--brand);color:var(--brand);background:#eaf0fd}
+  .mini.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .mini.liked{background:#efe7fb;border-color:#cbb6f0;color:#6b3fb5}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+    position:relative;transition:transform .2s,box-shadow .2s;
+  }
+  .step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .step:before{
+    counter-increment:s;content:counter(s);
+    position:absolute;top:-14px;left:16px;
+    width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+    display:grid;place-items:center;font-weight:800;font-size:.9rem;
+    box-shadow:0 6px 16px rgba(31,58,138,.28);
+  }
+  .step h3{margin:.6rem 0 .35rem;font-size:1rem;color:var(--brand-ink)}
+  .step p{margin:0;color:var(--muted);font-size:.9rem}
+
+  /* faq */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--brand-ink);
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;font-family:inherit;
+  }
+  .faq-q:hover{background:#f7f9fe}
+  .faq-q .plus{color:var(--brand);font-size:1.1rem;transition:transform .2s}
+  .faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+  .faq-a{padding:0 1.1rem 1rem;color:var(--muted);font-size:.93rem;display:none}
+  .faq-a.open{display:block}
+
+  /* media / notes */
+  .feature-split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+  .feature-split img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+  .check-list{list-style:none;padding:0;margin:1rem 0 0}
+  .check-list li{
+    position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--muted);font-size:.95rem;
+  }
+  .check-list li:before{
+    content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800;
+  }
+
+  .notice{
+    background:linear-gradient(135deg,#eef2fd,#e4f6f4);
+    border:1px solid #cfdcf7;border-radius:18px;padding:1.4rem 1.5rem;
+  }
+  .notice h3{margin:0 0 .5rem;color:var(--brand-ink);font-size:1.1rem}
+  .notice p{margin:0;color:var(--muted);font-size:.94rem}
+
+  /* footer */
+  footer.site{
+    background:var(--brand-ink);color:#c8d3ea;padding:2.4rem 0 1.4rem;margin-top:1rem;
+  }
+  footer.site a{color:#dfe7f7}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  .foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+  .foot-grid ul{list-style:none;padding:0;margin:0}
+  .foot-grid li{margin-bottom:.42rem;font-size:.88rem;color:#aebbd6}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#93a2c0;
+  }
+
+  /* toast + top */
+  #toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+    background:#0f1b33;color:#fff;padding:.65rem 1.1rem;border-radius:12px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:18px;bottom:22px;z-index:60;
+    width:46px;height:46px;border-radius:14px;border:1px solid var(--line);
+    background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand);color:#fff}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    .bar{flex-wrap:wrap}
+    .nav-toggle{display:block}
+    nav.main{width:100%;margin-left:0;max-height:0;overflow:hidden;transition:max-height .3s ease}
+    nav.main.open{max-height:520px}
+    nav.main ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .6rem;border-top:1px solid var(--line)}
+    nav.main a{padding:.6rem .7rem}
+    .hero{padding:2.2rem 0}
+    .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+    .stat b{font-size:1.05rem}
+    .grid-3,.grid-2,.steps,.feature-split{grid-template-columns:1fr}
+    section.block{padding:2.2rem 0}
+    .foot-grid{grid-template-columns:1fr;gap:1.2rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="私聊app下载 首页">
+      <span class="dot">私</span>私聊app下载
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features" data-nav>核心功能</a></li>
+        <li><a href="#versions" data-nav>版本更新</a></li>
+        <li><a href="#install" data-nav>下载安装</a></li>
+        <li><a href="#privacy" data-nav>隐私保护</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">● 官方指引 · 2026 冬季版</span>
+        <h1>私聊app下载：端到端加密的<em>即时私聊客户端</em>获取指南</h1>
+        <p class="lead">
+          如果你正在寻找安全、稳定、跨设备同步的私聊app下载方式，这里汇总了私聊客户端在 Android、iOS、Windows 与 macOS 上的安装说明、权限清单与版本记录。
+          所有安装包均在官方渠道分发，下载后可核对文件体积与摘要值，避免误装仿冒版本。
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#install">查看下载安装流程</a>
+          <a class="btn btn-ghost" href="#versions">浏览版本更新记录</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>4.8</b><span>综合评分</span></div>
+          <div class="stat"><b>2,316</b><span>用户评价数</span></div>
+          <div class="stat"><b>AES-256</b><span>消息加密标准</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=80"
+               alt="用户在手机上完成私聊app下载并开启加密对话界面" loading="lazy" width="900" height="562">
+        </div>
+        <div class="body">
+          <h2>私聊客户端 · 冬季稳定版 6.4</h2>
+          <p>新增消息引用回复、会话锁与多端草稿同步，弱网环境下首条消息平均送达时间缩短至 0.9 秒。</p>
+          <div class="meta-line">
+            <span class="tag">安装包 78MB</span>
+            <span class="tag">支持 Android 8+</span>
+            <span class="tag">无广告</span>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Core Features</div>
+        <h2 class="sec-title">私聊app下载之后，你会得到什么</h2>
+        <p>私聊客户端的产品逻辑围绕「小范围、高信任度的对话」展开，功能设计克制，不依赖信息流推荐，也不把消息内容用于任何商业分析。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">🔐</div>
+          <h3>端到端加密会话</h3>
+          <p>私聊消息在发送端完成加密，密钥通过双棘轮算法在双方设备间轮换。服务端仅存储密文与投递状态，无法还原聊天内容。</p>
+        </article>
+        <article class="card">
+          <div class="icon">⏳</div>
+          <h3>阅后即焚与定时清理</h3>
+          <p>可为单个会话开启 10 秒至 7 天的自动销毁策略，支持撤回已读消息。设备本地缓存按设定周期清理，减少留痕风险。</p>
+        </article>
+        <article class="card">
+          <div class="icon">📱</div>
+          <h3>多端同步草稿</h3>
+          <p>手机、平板与桌面端共享会话列表与输入草稿，切换设备后可继续编辑。同步过程同样加密，仅在同账号已授权设备间生效。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🛡️</div>
+          <h3>应用锁与隐私遮罩</h3>
+          <p>支持指纹、面容与六位口令三种解锁方式。切到后台时自动对会话列表加遮罩，避免被录屏或任务切换界面泄露内容。</p>
+        </article>
+        <article class="card">
+          <div class="icon">👥</div>
+          <h3>小群组与陌生会话筛选</h3>
+          <p>群组人数上限默认 20 人，可开启「仅好友可发起私聊」与「关键词拦截」。陌生会话统一归入待确认列表，不打断主对话。</p>
+        </article>
+        <article class="card">
+          <div class="icon">⚡</div>
+          <h3>弱网消息续传</h3>
+          <p>内置分片上传与断点续传机制，图片与语音在网络抖动时自动重试。下载私聊app后，在地铁、电梯等场景仍能保持消息队列完整。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="versions">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Release Notes</div>
+        <h2 class="sec-title">私聊app下载版本更新记录</h2>
+        <p>按时间倒序排列，可按标签筛选查看。以下更新说明均对应当前公开渠道的安装包，复制版本号可分享给好友。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="版本标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="android">Android</button>
+          <button class="chip" data-filter="ios">iOS</button>
+          <button class="chip" data-filter="desktop">桌面端</button>
+          <button class="chip" data-filter="security">安全</button>
+        </div>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input id="logSearch" type="search" placeholder="搜索版本号或更新关键词" aria-label="搜索版本更新记录">
+        </div>
+      </div>
+
+      <div id="logList">
+        <article class="log-item" data-tags="android ios desktop security">
+          <div class="log-top">
+            <span class="ver">6.4.0</span>
+            <span class="date">2026-11-26</span>
+            <span class="tag">稳定版</span>
+          </div>
+          <p>重构双棘轮密钥轮换流程，私聊会话首次握手耗时降低约 35%；新增消息引用与草稿多端同步；应用锁支持面容识别失败后的备用口令通道。</p>
+          <div class="log-actions">
+            <button class="mini like" data-like>👍 点赞 <span class="num">128</span></button>
+            <button class="mini fav" data-fav>☆ 收藏</button>
+            <button class="mini copy" data-copy="私聊 6.4.0 · 2026-11-26 稳定版">⧉ 复制版本号</button>
+          </div>
+        </article>
+
+        <article class="log-item" data-tags="android desktop security">
+          <div class="log-top">
+            <span class="ver">6.3.2</span>
+            <span class="date">2026-10-18</span>
+            <span class="tag">安全修复</span>
+          </div>
+          <p>修复群组邀请链接在特定条件下可能被重复解析的问题；加强本地数据库加密参数校验；优化 Android 端后台唤醒策略，待机功耗下降 12%。</p>
+          <div class="log-actions">
+            <button class="mini like" data-like>👍 点赞 <span class="num">96</span></button>
+            <button class="mini fav" data-fav>☆ 收藏</button>
+            <button class="mini copy" data-copy="私聊 6.3.2 · 2026-10-18 安全修复版">⧉ 复制版本号</button>
+          </div>
+        </article>
+
+        <article class="log-item" data-tags="ios android">
+          <div class="log-top">
+            <span class="ver">6.3.0</span>
+            <span class="date">2026-09-09</span>
+            <span class="tag">功能更新</span>
+          </div>
+          <p>新增陌生会话待确认列表与关键词拦截规则；语音消息支持倍速播放与波形预览；图片发送默认剥离 EXIF 位置信息，可在设置中恢复。</p>
+          <div class="log-actions">
+            <button class="mini like" data-like>👍 点赞 <span class="num">74</span></button>
+            <button class="mini fav" data-fav>☆ 收藏</button>
+            <button class="mini copy" data-copy="私聊 6.3.0 · 2026-09-09 功能更新版">⧉ 复制版本号</button>
+          </div>
+        </article>
+
+        <article class="log-item" data-tags="desktop android">
+          <div class="log-top">
+            <span class="ver">6.2.1</span>
+            <span class="date">2026-08-02</span>
+            <span class="tag">稳定版</span>
+          </div>
+          <p>桌面端支持全局快捷键唤起会话窗口；修复 macOS 端在休眠恢复后消息列表不刷新的问题；Android 端安装包体积压缩至 78MB。</p>
+          <div class="log-actions">
+            <button class="mini like" data-like>👍 点赞 <span class="num">61</span></button>
+            <button class="mini fav" data-fav>☆ 收藏</button>
+            <button class="mini copy" data-copy="私聊 6.2.1 · 2026-08-02 稳定版">⧉ 复制版本号</button>
+          </div>
+        </article>
+
+        <article class="log-item" data-tags="ios security">
+          <div class="log-top">
+            <span class="ver">6.2.0</span>
+            <span class="date">2026-07-06</span>
+            <span class="tag">安全升级</span>
+          </div>
+          <p>iOS 端接入系统钥匙串存储会话密钥；新增设备登录确认与异地登录提醒；阅后即焚计时器改为后台进程守护，避免划掉应用后失效。</p>
+          <div class="log-actions">
+            <button class="mini like" data-like>👍 点赞 <span class="num">53</span></button>
+            <button class="mini fav" data-fav>☆ 收藏</button>
+            <button class="mini copy" data-copy="私聊 6.2.0 · 2026-07-06 安全升级版">⧉ 复制版本号</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的版本记录，试试其他关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section class="block" id="install">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Installation</div>
+        <h2 class="sec-title">私聊app下载安装四步走</h2>
+        <p>整个流程约需三分钟。建议在稳定的 Wi-Fi 环境下完成私聊app下载，安装前先确认系统版本符合要求，避免中途失败。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认设备环境</h3>
+          <p>Android 8.0 及以上、iOS 14 及以上、Windows 10 或 macOS 12 均可安装。预留至少 300MB 可用空间用于缓存。</p>
+        </div>
+        <div class="step">
+          <h3>获取官方安装包</h3>
+          <p>在下载页选择对应平台，等待私聊app下载完成。页面会展示文件名与体积，下载后可对照文件属性核对。</p>
+        </div>
+        <div class="step">
+          <h3>完成安装与权限授予</h3>
+          <p>仅授予网络、存储与通知三项必要权限。若系统提示「来源未知」或「限制安装」，请在系统设置中放行本次安装。</p>
+        </div>
+        <div class="step">
+          <h3>注册并开启加密</h3>
+          <p>用手机号或邮箱完成验证，设置登录口令并绑定一至两台常用设备。进入设置页确认「端到端加密」处于开启状态。</p>
+        </div>
+      </div>
+
+      <div class="feature-split" style="margin-top:2.4rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=80"
+               alt="手机屏幕上显示私聊app下载完成后的聊天列表与加密状态标识" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <h3 style="font-size:1.25rem;color:var(--brand-ink);margin:0 0 .6rem">下载前需要核对的三个细节</h3>
+          <ul class="check-list">
+            <li>文件名是否与页面标注一致，Android 端为 APK，桌面端为 EXE 或 DMG。</li>
+            <li>安装包体积是否在合理区间，异常偏小的包极有可能是二次打包版本。</li>
+            <li>安装过程中是否出现额外捆绑提示，正规私聊客户端不会要求安装第三方组件。</li>
+            <li>首次启动时是否出现设备安全检测页，这是校验本地与云端文件一致性的必要步骤。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="notice" style="margin-top:2rem">
+        <h3>关于版本渠道的说明</h3>
+        <p>私聊客户端采用分批放量策略，部分用户在升级当天可能暂时看不到新版本推送。若已安装旧版本，耐心等待一至两天或手动检查更新即可，无需重复执行私聊app下载。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="privacy">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Privacy &amp; Security</div>
+        <h2 class="sec-title">隐私保护机制解析</h2>
+        <p>选择私聊app下载，很大程度是在选择一种数据边界。以下机制说明了客户端如何处理你的消息、联系人与设备信息。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="icon">🧩</div>
+          <h3>消息内容与投递信息分离</h3>
+          <p>消息正文以密文形式传输，投递记录中只保留时间戳、会话标识与送达状态。即便在排查故障时，服务端也无法读出对话文本。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🔑</div>
+          <h3>密钥保存在本地设备</h3>
+          <p>会话密钥在设备端生成，并受系统安全模块保护。更换设备需要通过已授权设备确认，旧设备的会话密钥会同步作废。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🗂️</div>
+          <h3>最小化权限申请</h3>
+          <p>私聊客户端不申请通讯录读取权限，添加好友依赖邀请码或二维码。剪贴板读取仅在粘贴发送时触发，且不写入日志。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🧾</div>
+          <h3>透明的数据保留周期</h3>
+          <p>已删除消息的云端密文在 7 日内彻底清理，撤回记录保留 30 天。用户可在客户端内导出个人数据副本，格式为加密压缩包。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">FAQ</div>
+        <h2 class="sec-title">私聊app下载常见问题</h2>
+        <p>点击问题展开答案。以下内容整理自用户支持记录，覆盖安装、加密、同步与账号迁移等高频场景。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">私聊app下载时提示安装被拦截怎么办？<span class="plus">+</span></button>
+          <div class="faq-a">这通常出现在 Android 端。请进入系统设置的安全或隐私面板，找到「安装未知应用」选项，为浏览器或文件管理器单独开启权限，然后重新执行私聊app下载与安装。安装完成后建议恢复原来设置。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">私聊app下载后消息不同步是什么原因？<span class="plus">+</span></button>
+          <div class="faq-a">先确认各端登录的是同一账号，且设备已通过登录确认。其次检查设置中「多端同步」开关是否开启。若仅个别消息未同步，多为网络波动导致，下拉会话列表手动刷新即可补全队列。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">端到端加密可以关闭吗？<span class="plus">+</span></button>
+          <div class="faq-a">一对一私聊的端到端加密默认开启且无法关闭，这是产品的基础设定。群组会话可按需开启加密，开启后新加入成员只能看到入群之后的消息。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">更换手机后如何继续使用？<span class="plus">+</span></button>
+          <div class="faq-a">在新设备完成私聊app下载并用同一账号登录，系统会向旧设备推送确认请求。在旧设备点击允许后，会话列表与草稿将加密同步到新设备，旧设备随即退出登录。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">客户端是否会有广告或推荐内容？<span class="plus">+</span></button>
+          <div class="faq-a">不会。私聊客户端不接入广告位，也不基于聊天内容做任何推荐。会话列表与消息流之间不插入第三方内容，这也是私聊app下载后界面保持干净的原因。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何确认我下载的是官方版本？<span class="plus">+</span></button>
+          <div class="faq-a">在客户端「设置—关于」页面查看版本号与构建编号，与本站更新记录中的信息核对即可。如发现版本号不一致或界面存在异常入口，请立即卸载并重新从官方渠道获取安装包。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="community">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Community</div>
+        <h2 class="sec-title">用户反馈与使用建议</h2>
+        <p>来自真实使用场景的观察，帮助你在完成私聊app下载后更快进入稳定使用状态。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">🎧</div>
+          <h3>远程协作小团队</h3>
+          <p>设计工作室把私聊客户端当作内部沟通工具，20 人以内的小群、文件传输与语音留言都在同一界面完成，减少在多款应用之间来回切换。</p>
+        </article>
+        <article class="card">
+          <div class="icon">✈️</div>
+          <h3>跨时区联络场景</h3>
+          <p>弱网续传与草稿同步让跨时区沟通更从容。消息发送失败时会保留在待发队列，网络恢复后自动补发，不必反复确认是否送达。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🩺</div>
+          <h3>注重隐私的个人用户</h3>
+          <p>应用锁与后台遮罩机制在通勤场景中尤其实用。开启阅后即焚后，敏感信息在约定时间内自动销毁，减少长期留存的顾虑。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>私聊app下载</h4>
+        <p style="font-size:.88rem;color:#aebbd6;margin:0 0 .5rem">
+          官方下载指引与产品说明站点，持续更新私聊客户端版本记录、加密机制与安装注意事项。
+        </p>
+        <p style="font-size:.84rem;color:#8f9fbd;margin:0">更新日期：2026-12-03</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#versions">版本更新</a></li>
+          <li><a href="#install">下载安装</a></li>
+          <li><a href="#privacy">隐私保护</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持平台</h4>
+        <ul>
+          <li>Android 8.0 及以上</li>
+          <li>iOS 14 及以上</li>
+          <li>Windows 10 / 11</li>
+          <li>macOS 12 及以上</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>技术支持：support@siliao-app-download.example</li>
+          <li>工作时段：周一至周五 9:00—18:00</li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 私聊app下载 · 本站内容为产品安装与使用指引</span>
+      <span>请通过官方渠道完成私聊app下载，谨防仿冒安装包</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.matches('a')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 版本标签筛选 + 搜索 */
+  var list = document.getElementById('logList');
+  var items = Array.prototype.slice.call(list.querySelectorAll('.log-item'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('logSearch');
+  var empty = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(it){
+      var tags = (it.dataset.tags || '').split(/\s+/);
+      var tagOk = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var textOk = !q || it.textContent.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && textOk;
+      it.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.hidden = visible > 0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.dataset.filter;
+      applyFilters();
+    });
+  });
+  search.addEventListener('input', applyFilters);
+
+  /* 点赞 / 收藏 / 复制 */
+  list.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var num = likeBtn.querySelector('.num');
+      var liked = likeBtn.classList.toggle('on');
+      var val = parseInt(num.textContent, 10);
+      num.textContent = liked ? val + 1 : Math.max(0, val - 1);
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var on = favBtn.classList.toggle('on');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var text = copyBtn.getAttribute('data-copy');
+      var done = function(){ showToast('已复制：' + text); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          fallbackCopy(text); done();
+        });
+      }else{
+        fallbackCopy(text); done();
+      }
+    }
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === idx){ a.setAttribute('aria-current','true'); }
+      else{ a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+})();
+</script>
+</body>
+</html>
